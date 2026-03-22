@@ -1,14 +1,14 @@
 module yaml
 
-#flag -I @VROOT/libyaml/include
-#flag @VROOT/libyaml/src/api.o
-#flag @VROOT/libyaml/src/dumper.o
-#flag @VROOT/libyaml/src/emitter.o
-#flag @VROOT/libyaml/src/loader.o
-#flag @VROOT/libyaml/src/parser.o
-#flag @VROOT/libyaml/src/reader.o
-#flag @VROOT/libyaml/src/scanner.o
-#flag @VROOT/libyaml/src/writer.o
+#flag -I @VMODROOT/libyaml/include
+#flag @VMODROOT/libyaml/src/api.o
+#flag @VMODROOT/libyaml/src/dumper.o
+#flag @VMODROOT/libyaml/src/emitter.o
+#flag @VMODROOT/libyaml/src/loader.o
+#flag @VMODROOT/libyaml/src/parser.o
+#flag @VMODROOT/libyaml/src/reader.o
+#flag @VMODROOT/libyaml/src/scanner.o
+#flag @VMODROOT/libyaml/src/writer.o
 #include "yaml.h"
 
 @[typedef]
