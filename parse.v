@@ -199,12 +199,10 @@ fn parse_value(parser &C.yaml_parser_t, event &C.yaml_event_t) !Any {
 			return Any(raw.clone())
 		}
 		C.YAML_ANY_SCALAR_STYLE {
-			return fail_decode('unexpected yaml scalar style ${event.data.scalar.style}',
-				event)
+			return fail_decode('unexpected yaml scalar style ${event.data.scalar.style}', event)
 		}
 		else {
-			return fail_decode('unrecognised yaml scalar style ${event.data.scalar.style}',
-				event)
+			return fail_decode('unrecognised yaml scalar style ${event.data.scalar.style}', event)
 		}
 	}
 }

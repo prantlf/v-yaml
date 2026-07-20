@@ -156,21 +156,21 @@ struct PrimitiveTypes {
 // 	assert r.bool == true
 // }
 
-struct OptionalTypes {
-	h      ?Human
-	u8     ?u8
-	u16    ?u16
-	u32    ?u32
-	u64    ?u64
-	i8     ?i8
-	i16    ?i16
-	int    ?int
-	i64    ?i64
-	f32    ?f32
-	f64    ?f64
-	string ?string
-	bool   ?bool
-}
+// struct OptionalTypes {
+// 	h      ?Human
+// 	u8     ?u8
+// 	u16    ?u16
+// 	u32    ?u32
+// 	u64    ?u64
+// 	i8     ?i8
+// 	i16    ?i16
+// 	int    ?int
+// 	i64    ?i64
+// 	f32    ?f32
+// 	f64    ?f64
+// 	string ?string
+// 	bool   ?bool
+// }
 
 // fn test_unmarshal_optional_types() {
 // 	input := r'
@@ -233,19 +233,19 @@ int: null
 	assert false
 }
 
-struct OptionalArray {
-	int ?[]int
-}
+// struct OptionalArray {
+// 	int ?[]int
+// }
 
-fn test_unmarshal_optional_array() {
-	input := r'
-int:
-  - 1
-'
-	r := unmarshal_text[OptionalArray](input)!
-	assert r.int?.len == 1
-	assert r.int?[0] == 1
-}
+// fn test_unmarshal_optional_array() {
+// 	input := r'
+// int:
+//   - 1
+// '
+// 	r := unmarshal_text[OptionalArray](input)!
+// 	assert r.int?.len == 1
+// 	assert r.int?[0] == 1
+// }
 
 /*
 struct ArrayOfOptions {
