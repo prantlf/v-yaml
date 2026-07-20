@@ -1,5 +1,11 @@
 # Changes
 
+## [0.3.0](https://github.com/prantlf/v-yaml/compare/v0.2.3...v0.3.0) (2026-07-20)
+
+### Features
+
+* Adapt to breaking changes in V ([01c54ce](https://github.com/prantlf/v-yaml/commit/01c54ce96598e7c82683cd416caa19b116bb627f))
+
 ## [0.2.3](https://github.com/prantlf/v-yaml/compare/v0.2.2...v0.2.3) (2025-07-31)
 
 ### Bug Fixes
