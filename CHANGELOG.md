@@ -1,5 +1,11 @@
 # Changes
 
+## [0.3.1](https://github.com/prantlf/v-yaml/compare/v0.3.0...v0.3.1) (2026-07-21)
+
+### Bug Fixes
+
+* Remove unnecessary casts ([d692172](https://github.com/prantlf/v-yaml/commit/d69217283d702d4fe98ec250810506b9ee50c372))
+
 ## [0.3.0](https://github.com/prantlf/v-yaml/compare/v0.2.3...v0.3.0) (2026-07-20)
 
 ### Features
