@@ -44,7 +44,7 @@ pub fn parse_text(input string) !Any {
 
 fn parse(parser &C.yaml_parser_t) !Any {
 	buf := []u8{len: int(sizeof(C.yaml_event_t))}
-	event := &C.yaml_event_t(&buf)
+	event := unsafe { &C.yaml_event_t(&buf) }
 	for {
 		if C.yaml_parser_parse(parser, event) == 0 {
 			return fail_parse(parser)
@@ -82,7 +82,7 @@ fn parse(parser &C.yaml_parser_t) !Any {
 
 fn parse_object(parser &C.yaml_parser_t) !Any {
 	buf := []u8{len: int(sizeof(C.yaml_event_t))}
-	event := &C.yaml_event_t(&buf)
+	event := unsafe { &C.yaml_event_t(&buf) }
 	mut object := map[string]Any{}
 	mut is_key := false
 	mut key := ''
@@ -137,7 +137,7 @@ fn parse_object(parser &C.yaml_parser_t) !Any {
 
 fn parse_array(parser &C.yaml_parser_t) !Any {
 	buf := []u8{len: int(sizeof(C.yaml_event_t))}
-	event := &C.yaml_event_t(&buf)
+	event := unsafe { &C.yaml_event_t(&buf) }
 	mut array := []Any{}
 	for {
 		if C.yaml_parser_parse(parser, event) == 0 {
