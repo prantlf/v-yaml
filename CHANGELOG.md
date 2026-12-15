@@ -1,5 +1,17 @@
 # Changes
 
+## [0.4.0](https://github.com/prantlf/v-yaml/compare/v0.3.1...v0.4.0) (2026-12-15)
+
+### Bug Fixes
+
+* Work around bugs in V ([06512a7](https://github.com/prantlf/v-yaml/commit/06512a76cee737869a3dbe10a3105c03c8f859c7))
+
+### BREAKING CHANGES
+
+Attribute "nullable" had to be renamed to "Nullable".
+Attribute "nooverflow" had to be renamed to "NoOverflow". The
+attributes have to be imported to files where they are used.
+
 ## [0.3.1](https://github.com/prantlf/v-yaml/compare/v0.3.0...v0.3.1) (2026-07-21)
 
 ### Bug Fixes
